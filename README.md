@@ -1,6 +1,8 @@
 # OSINT-Tools-Latvia
 <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Flag_of_Latvia.svg" alt="Latvia_FLAG"/>
-A list of OSINT resources and tools that may be useful when conducting investigations related to Latvia. Most of the resources and tools have versions in English, but Latvian versions are more complete. 
+A list of OSINT resources and tools that may be useful when conducting investigations related to Latvia. Most of the resources and tools have versions in English, but Latvian versions are more complete.
+
+![Last updated](https://img.shields.io/github/last-commit/paulpogoda/OSINT-Tools-Latvia?label=Last%20updated)
 
 ## Contributions
 Feel free to join this project — [OSINT For Countries V2.0](https://github.com/paulpogoda/OSINT-for-countries-V2.0)
